@@ -24,13 +24,18 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #143 [Reorder List](Medium/0143-reorder-list/) - Medium
 - #203 [Remove Linked List Elements](Easy/0203-remove-linked-list-elements/) - Easy
 
+## Simulation (2)
+
+- #2243 [Calculate Digit Sum of a String](Easy/2243-calculate-digit-sum-of-a-string/) - Easy
+- #3360 [Stone Removal Game](Easy/3360-stone-removal-game/) - Easy
+
 ## Array (1)
 
 - #49 [Group Anagrams](Medium/0049-group-anagrams/) - Medium
 
-## Simulation (1)
+## Math (1)
 
-- #2243 [Calculate Digit Sum of a String](Easy/2243-calculate-digit-sum-of-a-string/) - Easy
+- #3360 [Stone Removal Game](Easy/3360-stone-removal-game/) - Easy
 
 ## Sliding Window (1)
 
