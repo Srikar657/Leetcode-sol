@@ -6,30 +6,31 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 2 | 2 |
+| Easy | 3 | 3 |
 | Medium | 4 | 4 |
 | Hard | 0 | 0 |
-| **Total** | **6** | **6** |
+| **Total** | **7** | **7** |
 
-6 problem(s), 6 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-11-21).
+7 problem(s), 7 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-11-27).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 6 |
+| Python | 7 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-### Easy (2)
+### Easy (3)
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
 | 203 | [Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | Python | [folder](Easy/0203-remove-linked-list-elements/) |
 | 2243 | [Calculate Digit Sum of a String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | Python | [folder](Easy/2243-calculate-digit-sum-of-a-string/) |
+| 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Python | [folder](Easy/3360-stone-removal-game/) |
 
 ### Medium (4)
 
