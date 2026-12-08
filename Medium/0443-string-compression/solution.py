@@ -18,6 +18,5 @@ class Solution(object):
             if c >1:
                 res.extend(list(str(c)))
             i=j
-        chars+=res
-        for i in range(n):
-            chars.pop(0)
+        chars[:len(res)] = res
+        return len(res)
