@@ -14,14 +14,9 @@ class Solution(object):
             while j<(len(chars)) and chars[i]==chars[j]:
                     c+=1
                     j+=1
-            if c == 1:
-                res.append(str(chars[i]))
-            elif c >9:
-                res.append(str(chars[i]))
-                for i in str(c):
-                    res.append(i)
-            else:
-                res.extend([str(chars[i]),str(c)])
+            res.append(str(chars[i]))
+            if c >1:
+                res.extend(list(str(c)))
             i=j
         chars+=res
         for i in range(n):
